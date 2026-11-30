@@ -4,5 +4,6 @@
 window.TEAM = [
   // keep-sorted start
   { login: "MeKo-Christian", name: "Christian Budde", emoji: "🎛️", motto: "Erst messen, dann meinen." },
+  { login: "phenox-Marek", name: "Marek Zetycki", emoji: "🎛️", motto: "One world one future" },
   // keep-sorted end
 ];
